@@ -1,0 +1,16 @@
+{
+  "name": "casa-trompo-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API REST de Hogar Geriátrico Casa Trompo (Express + TypeScript + MySQL)",
+  "main": "dist/server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "typecheck": "tsc --noEmit"
+  }
+}
